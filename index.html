@@ -1020,7 +1020,7 @@
       }
       .doodle-float { display: none; }
     }
-        /* Override photo card & hero image framing */
+         /* Override photo card & hero image framing */
     .hero-polaroid-img,
     .photo-frame-box,
     .gallery-card img,
@@ -1037,6 +1037,30 @@
       height: 100%;
       object-fit: contain !important;
       object-position: center !important;
+    }
+
+    /* Exact framing for specific problem photos */
+    img[src*="IMG_20261207_203605_867.jpg"] {
+      width: 100% !important;
+      height: 100% !important;
+      object-fit: cover !important;
+      object-position: 45% 42% !important;
+    }
+
+    img[src*="IMG-20261216-WA0006.jpg"] {
+      width: 100% !important;
+      height: 100% !important;
+      object-fit: cover !important;
+      object-position: 50% 45% !important;
+    }
+
+    img[src*="IMG-20261207-WA0002.jpg"],
+    img[src*="IMG-20261207-WA0003.jpg"],
+    img[src*="IMG-20261207-WA0004.jpg"] {
+      width: 100% !important;
+      height: 100% !important;
+      object-fit: cover !important;
+      object-position: 50% 60% !important;
     }
   </style>
 </head>
