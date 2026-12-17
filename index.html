@@ -5,15 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>The World of Anwesha — A Little Universe of Roses, Smiles & Memories</title>
 
-  <!-- Progressive font loading with graceful system fallbacks -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet" />
 
   <style>
-    /* ============================================================
-       WEBSITE CONFIGURATION & COLOUR SYSTEM
-       ============================================================ */
     :root {
       --blush: #F8DCE5;
       --rose-petal: #F3B9CC;
@@ -25,7 +21,6 @@
       --berry-dark: #4A1F33;
       --soft-lavender: #E9DDF7;
       --muted-sage: #C9DCCB;
-      --sage-dark: #3B5B42;
       --card-bg: rgba(255, 250, 247, 0.88);
       --glass-border: rgba(157, 69, 104, 0.14);
       --shadow-soft: 0 18px 45px rgba(128, 59, 89, 0.11);
@@ -40,9 +35,6 @@
       --transition: 0.35s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
-    /* ============================================================
-       GLOBAL STYLES & RESET
-       ============================================================ */
     *, *::before, *::after {
       box-sizing: border-box;
       margin: 0;
@@ -88,7 +80,6 @@
       margin: 0 auto;
     }
 
-    /* Scroll progress bar */
     .scroll-progress {
       position: fixed;
       top: 0;
@@ -101,7 +92,6 @@
       transition: width 0.08s linear;
     }
 
-    /* Subtle floral preloader */
     .preloader {
       position: fixed;
       inset: 0;
@@ -133,7 +123,6 @@
       letter-spacing: 0.03em;
     }
 
-    /* Floating petal canvas layer */
     .petal-layer {
       position: fixed;
       inset: 0;
@@ -151,7 +140,6 @@
       user-select: none;
     }
 
-    /* Burst container for Bouquet button */
     .burst-container {
       position: fixed;
       inset: 0;
@@ -167,9 +155,6 @@
       animation: burstFly 1.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
     }
 
-    /* ============================================================
-       NAVIGATION
-       ============================================================ */
     .navbar {
       position: sticky;
       top: 12px;
@@ -237,7 +222,6 @@
       justify-content: center;
     }
 
-    /* Mobile drawer */
     .mobile-menu {
       display: none;
       position: fixed;
@@ -272,9 +256,6 @@
       background: var(--cotton-candy);
     }
 
-    /* ============================================================
-       SECTION SHARED STYLES
-       ============================================================ */
     section {
       position: relative;
       z-index: 2;
@@ -340,7 +321,6 @@
       background: linear-gradient(90deg, transparent, var(--rose-petal), transparent);
     }
 
-    /* Buttons */
     .btn {
       display: inline-flex;
       align-items: center;
@@ -382,7 +362,6 @@
       transform: translateY(-2px);
     }
 
-    /* Reveal animation */
     .reveal {
       opacity: 0;
       transform: translateY(24px);
@@ -394,9 +373,6 @@
       transform: translateY(0);
     }
 
-    /* ============================================================
-       SECTION 01 — HERO
-       ============================================================ */
     .hero {
       padding-top: clamp(36px, 5vw, 68px);
       padding-bottom: clamp(48px, 6vw, 80px);
@@ -463,7 +439,6 @@
       color: var(--deep-berry);
     }
 
-    /* Hero Portrait Frame (using uploaded photo 1033.jpg) */
     .hero-visual {
       position: relative;
       display: flex;
@@ -544,7 +519,6 @@
       transform: rotate(-5deg);
     }
 
-    /* Bouquet toast */
     .bouquet-toast {
       position: fixed;
       bottom: 24px;
@@ -585,9 +559,6 @@
       opacity: 0.85;
     }
 
-    /* ============================================================
-       SECTION 02 — HER WORLD
-       ============================================================ */
     .cards-4 {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
@@ -644,9 +615,6 @@
       color: #62354a;
     }
 
-    /* ============================================================
-       SECTION 03 — HER SCHOOL & ROOTS
-       ============================================================ */
     .roots-grid {
       display: grid;
       grid-template-columns: 1.1fr 0.9fr;
@@ -720,9 +688,6 @@
       color: var(--deep-berry);
     }
 
-    /* ============================================================
-       SECTION 04 — ROSE & BOUQUET KINGDOM
-       ============================================================ */
     .kingdom-layout {
       display: grid;
       grid-template-columns: 1.15fr 0.85fr;
@@ -809,7 +774,6 @@
       border-color: var(--deep-berry);
     }
 
-    /* Bouquet Preview Card */
     .bouquet-preview-card {
       background: linear-gradient(160deg, #fffdf9, var(--cotton-candy));
       border: 1.5px solid var(--rose-petal);
@@ -856,7 +820,6 @@
       min-height: 44px;
     }
 
-    /* Floral Stats */
     .stats-grid {
       display: grid;
       grid-template-columns: repeat(5, 1fr);
@@ -889,9 +852,6 @@
       color: #62354a;
     }
 
-    /* ============================================================
-       SECTION 05 — PHOTO GALLERY (8 REAL UPLOADED PHOTOS)
-       ============================================================ */
     .gallery-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
@@ -955,7 +915,6 @@
       padding: 0 4px;
     }
 
-    /* Lightbox */
     .lightbox {
       position: fixed;
       inset: 0;
@@ -1032,9 +991,6 @@
       cursor: pointer;
     }
 
-    /* ============================================================
-       SECTION 06 — STRICTLY FOR LAUGHS
-       ============================================================ */
     .laugh-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -1172,9 +1128,6 @@
       text-align: center;
     }
 
-    /* ============================================================
-       SECTION 07 — LITTLE SURPRISES
-       ============================================================ */
     .surprises-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
@@ -1214,9 +1167,6 @@
       min-height: 44px;
     }
 
-    /* ============================================================
-       SECTION 08 — HEARTFELT NOTE
-       ============================================================ */
     .note-paper {
       max-width: 780px;
       margin: 0 auto;
@@ -1242,9 +1192,6 @@
       margin-top: 12px;
     }
 
-    /* ============================================================
-       SECTION 09 — FINAL GOODBYE & FOOTER
-       ============================================================ */
     .goodbye {
       text-align: center;
       padding-bottom: 48px;
@@ -1290,9 +1237,6 @@
       background: var(--blush);
     }
 
-    /* ============================================================
-       KEYFRAMES
-       ============================================================ */
     @keyframes fallPetal {
       0% { transform: translateY(-40px) translateX(0) rotate(0deg); opacity: 0; }
       15% { opacity: 0.6; }
@@ -1320,9 +1264,6 @@
       to { opacity: 1; }
     }
 
-    /* ============================================================
-       RESPONSIVE BREAKPOINTS
-       ============================================================ */
     @media (max-width: 1024px) {
       .cards-4,
       .gallery-grid,
@@ -1393,28 +1334,21 @@
 </head>
 <body>
 
-  <!-- Scroll Progress Bar -->
   <div class="scroll-progress" id="scrollProgress"></div>
 
-  <!-- Soft Floral Preloader -->
   <div class="preloader" id="preloader" aria-hidden="true">
     <div class="preloader-rose">🌹</div>
     <p>Opening Anwesha's Little Universe...</p>
   </div>
 
-  <!-- Floating Petals Layer -->
   <div class="petal-layer" id="petalLayer" aria-hidden="true"></div>
   <div class="burst-container" id="burstContainer" aria-hidden="true"></div>
 
-  <!-- Toast for Virtual Bouquet -->
   <div class="bouquet-toast" id="bouquetToast" role="status" aria-live="polite">
     <strong>Someone just sent you a virtual bouquet! 🌹💐</strong>
     <span>Because ordinary days deserve extraordinary flowers.</span>
   </div>
 
-  <!-- ============================================================
-       NAVIGATION
-       ============================================================ -->
   <header class="navbar">
     <a href="#home" class="brand">🌹 <span>Anwesha</span></a>
     <ul class="nav-links">
@@ -1440,9 +1374,6 @@
   </nav>
 
   <main>
-    <!-- ============================================================
-         SECTION 01 — THE MAGICAL WELCOME
-         ============================================================ -->
     <section class="hero" id="home">
       <div class="container">
         <div class="hero-grid">
@@ -1471,8 +1402,7 @@
             <div class="hero-frame">
               <div class="hero-sticker">🌹 Rose Queen</div>
               <div class="hero-photo-wrap">
-                <!-- HERO PHOTO: 1033.jpg (Surrounded by pink bougainvillea flowers!) -->
-                <img src="1033.jpg" alt="Anwesha Nandi smiling next to vibrant pink flowers" />
+                <img src="IMG_20261207_203435_624.jpg" alt="Anwesha Nandi portrait" />
               </div>
               <div class="hero-frame-caption">Simply blooming, just like her favourite flowers 🌸</div>
               <div class="hero-sticker-bottom">✨ 100% Pure Sunshine</div>
@@ -1485,9 +1415,6 @@
 
     <div class="divider"><span>🌹</span></div>
 
-    <!-- ============================================================
-         SECTION 02 — HER WORLD
-         ============================================================ -->
     <section id="her-world">
       <div class="container">
         <div class="section-header reveal">
@@ -1526,9 +1453,6 @@
 
     <div class="divider"><span>🌷</span></div>
 
-    <!-- ============================================================
-         SECTION 03 — HER SCHOOL & ROOTS
-         ============================================================ -->
     <section id="roots">
       <div class="container">
         <div class="section-header reveal">
@@ -1578,7 +1502,6 @@
           <div class="scrapbook-card map-card reveal">
             <h3 style="text-align:center;">West Bengal, India</h3>
             <div class="map-svg-box">
-              <!-- Delicate illustrated map-style badge -->
               <svg viewBox="0 0 220 260" width="190" aria-label="Illustrated location card for Birpara, West Bengal">
                 <defs>
                   <linearGradient id="wbGrad" x1="0" y1="0" x2="1" y2="1">
@@ -1587,7 +1510,6 @@
                   </linearGradient>
                 </defs>
                 <path d="M95,22 C112,18 134,26 142,42 C148,55 130,66 118,74 C112,86 125,96 130,112 C138,132 146,150 142,175 C138,198 116,216 98,236 C84,220 74,200 72,174 C70,150 82,130 88,108 C92,90 74,80 68,66 C62,48 76,26 95,22 Z" fill="url(#wbGrad)" stroke="#9D4568" stroke-width="2.5"/>
-                <!-- North Bengal Pin (Alipurduar / Birpara) -->
                 <circle cx="118" cy="44" r="14" fill="rgba(157,69,104,0.18)"/>
                 <circle cx="118" cy="44" r="6" fill="#803B59"/>
                 <path d="M126,44 L165,30" stroke="#803B59" stroke-width="1.5" stroke-dasharray="3 3"/>
@@ -1603,9 +1525,6 @@
 
     <div class="divider"><span>💐</span></div>
 
-    <!-- ============================================================
-         SECTION 04 — THE ROSE & BOUQUET KINGDOM
-         ============================================================ -->
     <section id="roses">
       <div class="container">
         <div class="section-header reveal">
@@ -1656,7 +1575,6 @@
           </div>
         </div>
 
-        <!-- Playful Floral Stats -->
         <div class="stats-grid reveal">
           <div class="stat-card">
             <div class="stat-value">100%</div>
@@ -1687,9 +1605,6 @@
 
     <div class="divider"><span>📸</span></div>
 
-    <!-- ============================================================
-         SECTION 05 — HER PHOTO GALLERY (ALL UPLOADED PHOTOS)
-         ============================================================ -->
     <section id="gallery">
       <div class="container">
         <div class="section-header reveal">
@@ -1702,7 +1617,7 @@
           <!-- PHOTO_SLOT_1 -->
           <figure class="gallery-item reveal" data-index="0">
             <div class="gallery-thumb">
-              <img src="1040.jpg" alt="Anwesha Nandi smiling in traditional white and maroon saree" />
+              <img src="IMG-20261207-WA0001.jpg" alt="Anwesha Nandi photo 1" />
             </div>
             <figcaption class="gallery-caption">A beautiful day, a beautiful smile.</figcaption>
           </figure>
@@ -1710,7 +1625,7 @@
           <!-- PHOTO_SLOT_2 -->
           <figure class="gallery-item reveal" data-index="1">
             <div class="gallery-thumb square">
-              <img src="1041.jpg" alt="Anwesha Nandi wearing pink saree and traditional jewelry" />
+              <img src="IMG-20261207-WA0002.jpg" alt="Anwesha Nandi photo 2" />
             </div>
             <figcaption class="gallery-caption">Simply Anwesha. 🌸</figcaption>
           </figure>
@@ -1718,7 +1633,7 @@
           <!-- PHOTO_SLOT_3 -->
           <figure class="gallery-item reveal" data-index="2">
             <div class="gallery-thumb">
-              <img src="1039.jpg" alt="Anwesha Nandi resting her chin on her hand smiling gently" />
+              <img src="IMG-20261207-WA0003.jpg" alt="Anwesha Nandi photo 3" />
             </div>
             <figcaption class="gallery-caption">A little moment of happiness.</figcaption>
           </figure>
@@ -1726,15 +1641,15 @@
           <!-- PHOTO_SLOT_4 -->
           <figure class="gallery-item reveal" data-index="3">
             <div class="gallery-thumb">
-              <img src="1035.jpg" alt="Anwesha Nandi in red and white saree with pearl choker" />
+              <img src="IMG-20261207-WA0004.jpg" alt="Anwesha Nandi photo 4" />
             </div>
-            <figcaption class="gallery-caption">Grace in red & white. 🌹</figcaption>
+            <figcaption class="gallery-caption">Grace & sweet vibes. 🌹</figcaption>
           </figure>
 
           <!-- PHOTO_SLOT_5 -->
           <figure class="gallery-item reveal" data-index="4">
             <div class="gallery-thumb square">
-              <img src="1032.jpg" alt="Close-up portrait of Anwesha Nandi smiling outdoors" />
+              <img src="IMG-20261216-WA0006.jpg" alt="Anwesha Nandi photo 5" />
             </div>
             <figcaption class="gallery-caption">Pure sunshine & sweet smiles.</figcaption>
           </figure>
@@ -1742,15 +1657,15 @@
           <!-- PHOTO_SLOT_6 -->
           <figure class="gallery-item reveal" data-index="5">
             <div class="gallery-thumb">
-              <img src="1044.jpg" alt="Anwesha Nandi celebrating with colours in a pink saree" />
+              <img src="IMG-20261216-WA0008.jpg" alt="Anwesha Nandi photo 6" />
             </div>
-            <figcaption class="gallery-caption">Colours, joy & festive vibes. 🎨</figcaption>
+            <figcaption class="gallery-caption">Joyful moments captured. ✨</figcaption>
           </figure>
 
           <!-- PHOTO_SLOT_7 -->
           <figure class="gallery-item reveal" data-index="6">
             <div class="gallery-thumb square">
-              <img src="1036.jpg" alt="Anwesha Nandi smiling casually in a light pink tee" />
+              <img src="IMG-20261216-WA0009.jpg" alt="Anwesha Nandi photo 7" />
             </div>
             <figcaption class="gallery-caption">A memory worth keeping.</figcaption>
           </figure>
@@ -1758,15 +1673,22 @@
           <!-- PHOTO_SLOT_8 -->
           <figure class="gallery-item reveal" data-index="7">
             <div class="gallery-thumb landscape">
-              <img src="1043.jpg" alt="Childhood collage photo of Anwesha Nandi" />
+              <img src="IMG_20261207_203605_867.jpg" alt="Anwesha Nandi photo 8" />
             </div>
-            <figcaption class="gallery-caption">Tiny Anwesha — cute from day one! 🎀</figcaption>
+            <figcaption class="gallery-caption">Evening smiles & memories. 🎀</figcaption>
+          </figure>
+
+          <!-- PHOTO_SLOT_9 -->
+          <figure class="gallery-item reveal" data-index="8">
+            <div class="gallery-thumb">
+              <img src="IMG_20261217_154219.jpg" alt="Anwesha Nandi photo 9" />
+            </div>
+            <figcaption class="gallery-caption">Fresh little moment! 🌷</figcaption>
           </figure>
         </div>
       </div>
     </section>
 
-    <!-- Lightbox Modal -->
     <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo Lightbox">
       <div class="lightbox-inner">
         <button class="lb-close" id="lbClose" aria-label="Close lightbox">×</button>
@@ -1779,9 +1701,6 @@
 
     <div class="divider"><span>😂</span></div>
 
-    <!-- ============================================================
-         SECTION 06 — STRICTLY FOR LAUGHS
-         ============================================================ -->
     <section id="laughs">
       <div class="container">
         <div class="section-header reveal">
@@ -1790,7 +1709,6 @@
           <p class="section-subtitle">Fictional awards, very serious rose rules, and a button built strictly for giggles.</p>
         </div>
 
-        <!-- Official Awards -->
         <div class="laugh-grid reveal">
           <div class="award-card">
             <span class="trophy">🏆</span>
@@ -1819,7 +1737,6 @@
           </div>
         </div>
 
-        <!-- Rulebook -->
         <div class="rulebook-box reveal">
           <h3 style="margin-bottom:12px;">The Official Rulebook of Anwesha</h3>
           <div class="rule-item">
@@ -1844,7 +1761,6 @@
           </div>
         </div>
 
-        <!-- Emergency Cards -->
         <div class="emergency-grid reveal">
           <div class="emergency-card">
             <span class="emergency-tag">🚨 Emergency 01</span>
@@ -1863,13 +1779,11 @@
           </div>
         </div>
 
-        <!-- Make Anwesha Laugh Button -->
         <div class="laugh-generator reveal">
           <h3>The Official Smile Machine</h3>
           <div class="joke-output" id="jokeOutput">Press the button below for an instant giggle... 😁</div>
           <button type="button" class="btn btn-primary" id="laughBtn">Make Anwesha Laugh 😂</button>
 
-          <!-- Editable Inside Jokes Slots -->
           <div class="inside-jokes-box">
             <div class="joke-placeholder">[INSERT FUNNY INSIDE JOKE / MOMENT HERE]</div>
             <div class="joke-placeholder">[INSERT A FUNNY THING ANWESHA ONCE SAID HERE]</div>
@@ -1881,9 +1795,6 @@
 
     <div class="divider"><span>🎁</span></div>
 
-    <!-- ============================================================
-         SECTION 07 — LITTLE SURPRISES
-         ============================================================ -->
     <section id="surprises">
       <div class="container">
         <div class="section-header reveal">
@@ -1926,9 +1837,6 @@
 
     <div class="divider"><span>💌</span></div>
 
-    <!-- ============================================================
-         SECTION 08 — A LITTLE MESSAGE FROM THE HEART
-         ============================================================ -->
     <section id="note">
       <div class="container">
         <div class="note-paper reveal">
@@ -1945,9 +1853,6 @@
       </div>
     </section>
 
-    <!-- ============================================================
-         SECTION 09 — THE FINAL GOODBYE
-         ============================================================ -->
     <section class="goodbye">
       <div class="container reveal">
         <div style="font-size:3rem; margin-bottom:10px;">💐🌹✨</div>
@@ -1966,17 +1871,12 @@
     </a>
   </footer>
 
-  <!-- ============================================================
-       JAVASCRIPT INTERACTIONS
-       ============================================================ -->
   <script>
-    // Preloader
     window.addEventListener('load', () => {
       const preloader = document.getElementById('preloader');
       setTimeout(() => preloader.classList.add('hidden'), 450);
     });
 
-    // Scroll Progress Bar
     const scrollProgress = document.getElementById('scrollProgress');
     window.addEventListener('scroll', () => {
       const scrollTop = window.scrollY;
@@ -1985,7 +1885,6 @@
       scrollProgress.style.width = `${pct}%`;
     });
 
-    // Mobile Menu Toggle
     const menuToggle = document.getElementById('menuToggle');
     const mobileMenu = document.getElementById('mobileMenu');
     menuToggle.addEventListener('click', () => {
@@ -2001,7 +1900,6 @@
       });
     });
 
-    // Gentle Floating Petals (lightweight)
     const petalLayer = document.getElementById('petalLayer');
     const petalSymbols = ['🌸', '🌹', '🌷', '✨'];
     for (let i = 0; i < 14; i++) {
@@ -2015,7 +1913,6 @@
       petalLayer.appendChild(span);
     }
 
-    // Intersection Observer for Reveal Animations
     const observer = new IntersectionObserver((entries) => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
@@ -2026,7 +1923,6 @@
     }, { threshold: 0.12 });
     document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 
-    // Bouquet Emoji Burst Helper
     const burstContainer = document.getElementById('burstContainer');
     function triggerBurst(originEl, emojis = ['🌹', '💐', '🌸', '🌷', '✨', '💖']) {
       const rect = originEl.getBoundingClientRect();
@@ -2048,7 +1944,6 @@
       }
     }
 
-    // Hero "Send Her a Bouquet" Button
     const sendBouquetBtn = document.getElementById('sendBouquetBtn');
     const bouquetToast = document.getElementById('bouquetToast');
     let toastTimer;
@@ -2059,7 +1954,6 @@
       toastTimer = setTimeout(() => bouquetToast.classList.remove('show'), 4200);
     });
 
-    // Interactive Bouquet Builder
     const flowerChips = document.querySelectorAll('#flowerChips .chip');
     const ribbonSwatches = document.querySelectorAll('#ribbonOptions .ribbon-swatch');
     const bouquetStage = document.getElementById('bouquetStage');
@@ -2076,7 +1970,6 @@
       if (selected.length === 0) {
         bouquetStage.textContent = '🌹';
       } else {
-        // Repeat nicely so it looks like a lush bouquet
         const display = [...selected, ...selected].slice(0, 7).join(' ');
         bouquetStage.textContent = display;
       }
@@ -2108,7 +2001,6 @@
       bouquetStatus.textContent = 'Dream bouquet officially crafted for Anwesha! 💐✨';
     });
 
-    // Photo Gallery Lightbox
     const galleryItems = Array.from(document.querySelectorAll('.gallery-item'));
     const lightbox = document.getElementById('lightbox');
     const lbImg = document.getElementById('lbImg');
@@ -2151,7 +2043,6 @@
       if (e.key === 'ArrowRight') openLightbox(currentIdx + 1);
     });
 
-    // Make Anwesha Laugh Generator
     const jokes = [
       'hee hee hee 😁',
       'Breaking news: A rose has requested a selfie with Anwesha.',
@@ -2170,7 +2061,6 @@
       triggerBurst(laughBtn, ['😂', '😁', '🌹', '✨']);
     });
 
-    // Little Surprises
     const envBtn = document.getElementById('envBtn');
     const envIcon = document.getElementById('envIcon');
     const envText = document.getElementById('envText');
